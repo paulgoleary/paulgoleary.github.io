@@ -1,0 +1,6 @@
+{
+  "issuer": "https://paulgoleary.github.io",
+  "jwks_uri": "https://paulgoleary.github.io/.well-known/jwks.json",
+  "client_name": "Paul O'Leary",
+  "logo_uri": "https://avatars.githubusercontent.com/u/4622886?v=4"
+}

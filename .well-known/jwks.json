@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "sKJ_EodFKuXDbdSrp7eg1OXNofRcooLdoNYE6CgubNI",
+      "y": "tH2OomsFkOB58lvr_xfidWQIFqZS3iaja2wsqA_ePvI",
+      "kid": "2026-07-22_5c6",
+      "use": "sig",
+      "alg": "ES256",
+      "aauth": {
+        "device": "pauls-mac-mini",
+        "created": "2026-07-22"
+      }
+    }
+  ]
+}
